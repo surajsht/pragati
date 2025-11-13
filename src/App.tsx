@@ -1,5 +1,13 @@
+import Navbar from "./component/navbar/Navbar";
+import ResponsiveNavbar from "./component/navbar/ResponsiveNavbar";
+
 const App = () => {
-  return <div>App</div>;
+  return (
+    <div className="bg-background">
+      <Navbar />
+      <ResponsiveNavbar />
+    </div>
+  );
 };
 
 export default App;
