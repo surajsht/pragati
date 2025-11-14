@@ -14,7 +14,7 @@ const ResponsiveNavbar = () => {
   };
 
   return (
-    <div className="container py-4 lg:hidden">
+    <div className="container md:hidden">
       <div className="flex items-center justify-between gap-4">
         <h1 className="font-bold font-heading text-4xl text-primary">
           Pragati
@@ -31,7 +31,7 @@ const ResponsiveNavbar = () => {
         }`}
       >
         <button
-          className="absolute top-4 left-7 text-2xl"
+          className="absolute top-4 left-7 text-2xl hover:text-accent"
           onClick={closeNavbar}
         >
           <IoClose />

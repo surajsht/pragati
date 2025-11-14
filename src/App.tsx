@@ -1,11 +1,9 @@
-import Navbar from "./component/navbar/Navbar";
-import ResponsiveNavbar from "./component/navbar/ResponsiveNavbar";
+import Dashboard from "./page/Dashboard";
 
 const App = () => {
   return (
     <div className="bg-background">
-      <Navbar />
-      <ResponsiveNavbar />
+      <Dashboard />
     </div>
   );
 };
